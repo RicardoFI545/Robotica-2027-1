@@ -1,0 +1,27 @@
+[4.192s] Invoking command in '/home/lyfren-arkwraith/Dev/Semestre-2027-1/Python/robot_ws/build/robot_bringup': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PS1=(EntornoROS) \[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ PYTHONPATH=/home/lyfren-arkwraith/Dev/Semestre-2027-1/Python/robot_ws/build/robot_bringup/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lyfren-arkwraith/Dev/Semestre-2027-1/Python/robot_ws/install/robot_bringup/lib/python3.12/site-packages:${PYTHONPATH} VIRTUAL_ENV_PROMPT=(EntornoROS) /home/lyfren-arkwraith/Dev/Scripts/EntornoROS/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/lyfren-arkwraith/Dev/Semestre-2027-1/Python/robot_ws/build/robot_bringup/build --no-deps symlink_data
+[4.492s] running develop
+[4.691s] running egg_info
+[4.691s] creating robot_bringup.egg-info
+[4.710s] writing robot_bringup.egg-info/PKG-INFO
+[4.710s] writing dependency_links to robot_bringup.egg-info/dependency_links.txt
+[4.711s] writing requirements to robot_bringup.egg-info/requires.txt
+[4.711s] writing top-level names to robot_bringup.egg-info/top_level.txt
+[4.711s] writing manifest file 'robot_bringup.egg-info/SOURCES.txt'
+[4.750s] reading manifest file 'robot_bringup.egg-info/SOURCES.txt'
+[4.750s] writing manifest file 'robot_bringup.egg-info/SOURCES.txt'
+[4.771s] running build_ext
+[4.771s] Creating /home/lyfren-arkwraith/Dev/Semestre-2027-1/Python/robot_ws/install/robot_bringup/lib/python3.12/site-packages/robot-bringup.egg-link (link to .)
+[4.771s] 
+[4.771s] Installed /home/lyfren-arkwraith/Dev/Semestre-2027-1/Python/robot_ws/build/robot_bringup
+[4.772s] running symlink_data
+[4.772s] creating /home/lyfren-arkwraith/Dev/Semestre-2027-1/Python/robot_ws/install/robot_bringup/share/ament_index
+[4.772s] creating /home/lyfren-arkwraith/Dev/Semestre-2027-1/Python/robot_ws/install/robot_bringup/share/ament_index/resource_index
+[4.772s] creating /home/lyfren-arkwraith/Dev/Semestre-2027-1/Python/robot_ws/install/robot_bringup/share/ament_index/resource_index/packages
+[4.772s] symbolically linking /home/lyfren-arkwraith/Dev/Semestre-2027-1/Python/robot_ws/build/robot_bringup/resource/robot_bringup -> /home/lyfren-arkwraith/Dev/Semestre-2027-1/Python/robot_ws/install/robot_bringup/share/ament_index/resource_index/packages
+[4.772s] symbolically linking /home/lyfren-arkwraith/Dev/Semestre-2027-1/Python/robot_ws/build/robot_bringup/package.xml -> /home/lyfren-arkwraith/Dev/Semestre-2027-1/Python/robot_ws/install/robot_bringup/share/robot_bringup
+[4.772s] creating /home/lyfren-arkwraith/Dev/Semestre-2027-1/Python/robot_ws/install/robot_bringup/share/robot_bringup/launch
+[4.772s] symbolically linking /home/lyfren-arkwraith/Dev/Semestre-2027-1/Python/robot_ws/build/robot_bringup/launch/rviz_bringup.launch.py -> /home/lyfren-arkwraith/Dev/Semestre-2027-1/Python/robot_ws/install/robot_bringup/share/robot_bringup/launch
+[4.773s] symbolically linking /home/lyfren-arkwraith/Dev/Semestre-2027-1/Python/robot_ws/build/robot_bringup/launch/trajectory_bringup.launch.py -> /home/lyfren-arkwraith/Dev/Semestre-2027-1/Python/robot_ws/install/robot_bringup/share/robot_bringup/launch
+[4.773s] symbolically linking /home/lyfren-arkwraith/Dev/Semestre-2027-1/Python/robot_ws/build/robot_bringup/launch/rviz_bringup_2.launch.py -> /home/lyfren-arkwraith/Dev/Semestre-2027-1/Python/robot_ws/install/robot_bringup/share/robot_bringup/launch
+[4.773s] symbolically linking /home/lyfren-arkwraith/Dev/Semestre-2027-1/Python/robot_ws/build/robot_bringup/launch/rviz_bringup_3.launch.py -> /home/lyfren-arkwraith/Dev/Semestre-2027-1/Python/robot_ws/install/robot_bringup/share/robot_bringup/launch
+[4.855s] Invoked command in '/home/lyfren-arkwraith/Dev/Semestre-2027-1/Python/robot_ws/build/robot_bringup' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PS1=(EntornoROS) \[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ PYTHONPATH=/home/lyfren-arkwraith/Dev/Semestre-2027-1/Python/robot_ws/build/robot_bringup/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lyfren-arkwraith/Dev/Semestre-2027-1/Python/robot_ws/install/robot_bringup/lib/python3.12/site-packages:${PYTHONPATH} VIRTUAL_ENV_PROMPT=(EntornoROS) /home/lyfren-arkwraith/Dev/Scripts/EntornoROS/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/lyfren-arkwraith/Dev/Semestre-2027-1/Python/robot_ws/build/robot_bringup/build --no-deps symlink_data

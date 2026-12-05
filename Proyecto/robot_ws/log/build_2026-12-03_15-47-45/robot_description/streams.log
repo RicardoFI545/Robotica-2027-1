@@ -1,0 +1,15 @@
+[4.415s] Invoking command in '/home/lyfren-arkwraith/Dev/Semestre-2027-1/Python/robot_ws/build/robot_description': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PS1=(EntornoROS) \[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ PYTHONPATH=/home/lyfren-arkwraith/Dev/Semestre-2027-1/Python/robot_ws/build/robot_description/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lyfren-arkwraith/Dev/Semestre-2027-1/Python/robot_ws/install/robot_description/lib/python3.12/site-packages:${PYTHONPATH} VIRTUAL_ENV_PROMPT=(EntornoROS) /home/lyfren-arkwraith/Dev/Scripts/EntornoROS/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/lyfren-arkwraith/Dev/Semestre-2027-1/Python/robot_ws/build/robot_description/build --no-deps symlink_data
+[4.706s] running develop
+[4.888s] running egg_info
+[4.905s] writing robot_description.egg-info/PKG-INFO
+[4.905s] writing dependency_links to robot_description.egg-info/dependency_links.txt
+[4.906s] writing requirements to robot_description.egg-info/requires.txt
+[4.906s] writing top-level names to robot_description.egg-info/top_level.txt
+[4.941s] reading manifest file 'robot_description.egg-info/SOURCES.txt'
+[4.946s] writing manifest file 'robot_description.egg-info/SOURCES.txt'
+[4.965s] running build_ext
+[4.965s] Creating /home/lyfren-arkwraith/Dev/Semestre-2027-1/Python/robot_ws/install/robot_description/lib/python3.12/site-packages/robot-description.egg-link (link to .)
+[4.973s] 
+[4.974s] Installed /home/lyfren-arkwraith/Dev/Semestre-2027-1/Python/robot_ws/build/robot_description
+[4.974s] running symlink_data
+[5.173s] Invoked command in '/home/lyfren-arkwraith/Dev/Semestre-2027-1/Python/robot_ws/build/robot_description' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PS1=(EntornoROS) \[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ PYTHONPATH=/home/lyfren-arkwraith/Dev/Semestre-2027-1/Python/robot_ws/build/robot_description/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lyfren-arkwraith/Dev/Semestre-2027-1/Python/robot_ws/install/robot_description/lib/python3.12/site-packages:${PYTHONPATH} VIRTUAL_ENV_PROMPT=(EntornoROS) /home/lyfren-arkwraith/Dev/Scripts/EntornoROS/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/lyfren-arkwraith/Dev/Semestre-2027-1/Python/robot_ws/build/robot_description/build --no-deps symlink_data
