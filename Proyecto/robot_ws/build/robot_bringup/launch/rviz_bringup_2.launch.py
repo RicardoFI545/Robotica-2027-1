@@ -1,1 +1,1 @@
-/home/lyfren-arkwraith/Dev/Semestre-2027-1/Python/robot_ws/src/robot_bringup/launch/rviz_bringup_2.launch.py
+/home/lyfren-arkwraith/Dev/Robotica-2027-1/Proyecto/robot_ws/src/robot_bringup/launch/rviz_bringup_2.launch.py
