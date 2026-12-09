@@ -1,71 +1,134 @@
+
+<!-- Se le asigna un nombre al modelo URDF y se habilita el espacio de nombres para interpretar macros y variables si se compila con Xacro -->
 <robot name="robot" xmlns:xacro="http://www.ros.org/wiki/xacro">
-  <!--Descripción de los eslabones-->
+  
+  <!--Descripción de los eslabones, cada link es un eslabon-->
+
+  <!-- Abre el bloque del primer eslabon, la base -->
   <link name="base_link">
+    <!-- Abre el bloque del aspecto visual del eslabon -->
     <visual>
+      <!-- Le asigna una geometria 3D al eslabon -->
       <geometry>
+        <!-- Dicha geometria es una caja con dimensiones en sistema internacional (metros) -->
         <box size="0.5 0.5 0.1"/>
       </geometry>
+      <!-- Desplaza el origen del cuerpo 5 cm hacia el lado negativo del eje z, de este modo la cara de la caja coincide con el origen global  -->
       <origin xyz="0 0 -0.05"/>
+      <!-- Se le asigna un material con un nombre -->
       <material name="black">
+        <!-- Dicho material tiene los sigUientes valores rgba que corresponden a un negro semitranaparente (el valor a es alpha que indica tranparencia)  -->
         <color rgba="0 0 0 0.5"/>
       </material>
     </visual>
   </link>
 
+  <!-- Abre el bloque del segundo eslabon, el hombro -->
   <link name="shoulder_link">
+    <!-- Abre el bloque del aspecto visual del eslabon -->
     <visual>
+      <!-- Le asigna una geometria 3D al eslabon -->
       <geometry>
+        <!-- Dicha geometria es una caja con dimensiones en sistema internacional (metros) -->
         <box size="0.3 0.05 0.05"/>
       </geometry>
+      <!-- Desplaza el origen del cuerpo 15 cm hacia el lado positivo del eje x, de este modo al alinear el eje de rotacion se encuentrara en un extremo de la caja y no en el centro  -->
       <origin xyz="0.15 0 0"/>
+      <!-- Se le asigna un material con un nombre -->
       <material name="cyan">
+        <!-- Dicho material tiene los sigUientes valores rgba que corresponden a un cyan opaco  -->
         <color rgba="0 1 1 1"/>
       </material>
     </visual>
   </link>
+
+  <!-- Abre el bloque del tercer eslabon, el brazo -->
   <link name="arm_link">
+    <!-- Abre el bloque del aspecto visual del eslabon -->
     <visual>
+      <!-- Le asigna una geometria 3D al eslabon -->
       <geometry>
+        <!-- Dicha geometria es una caja con dimensiones en sistema internacional (metros) -->
         <box size="0.3 0.05 0.05"/>
       </geometry>
+      <!-- Desplaza el origen del cuerpo 15 cm hacia el lado positivo del eje x, de este modo al alinear el eje de rotacion se encuentrara en un extremo de la caja y no en el centro  -->
       <origin xyz="0.15 0 0"/>
+      <!-- Se le asigna un material con un nombre -->
       <material name="magenta">
+        <!-- Dicho material tiene los sigUientes valores rgba que corresponden a un magenta opaco  -->
         <color rgba="1 0 1 1"/>
       </material>
     </visual>
   </link>
+  
+  <!-- Abre el bloque del cuarto eslabon, el antebrazo -->
   <link name="forearm_link">
+    <!-- Abre el bloque del aspecto visual del eslabon -->
     <visual>
+      <!-- Le asigna una geometria 3D al eslabon -->
       <geometry>
+        <!-- Dicha geometria es una caja con dimensiones en sistema internacional (metros) -->
         <box size="0.3 0.05 0.05"/>
       </geometry>
+      <!-- Desplaza el origen del cuerpo 15 cm hacia el lado positivo del eje x, de este modo al alinear el eje de rotacion se encuentrara en un extremo de la caja y no en el centro  -->
       <origin xyz="0.15 0 0"/>
+      <!-- Se le asigna un material con un nombre -->
       <material name="yellow">
+        <!-- Dicho material tiene los sigUientes valores rgba que corresponden a un amarillo opaco  -->
         <color rgba="1 1 0 1"/>
       </material>
     </visual>
   </link>
 
   <!--Descripción de las juntas-->
+  <!-- Cada junta debe tener un tipo, ele eje de la junta, un eslabon padre, un eslabon hijo ademas de otros -->
+  <!-- elementos como limites superior e inferior, torque maximo, velocidad y rotaciones y traslaciones del origen de la junta -->
+  <!-- Nota: Cada eslabon puede tener unicamente un padre, aunque si puede tener varios hijos -->
+
+  <!-- Abre el bloque de la  primera junta con un nombre y tipo (revolucion) -->
   <joint name="shoulder_joint" type="revolute"> <!--tipo de junta: revolute, prismatic, fixed-->
+    <!-- El eslabon padre es la base -->
     <parent link="base_link"/>
+    <!-- El eslabon hijo es el hombro -->
     <child link="shoulder_link"/>
+    <!-- La junta rotara en el eje z -->
     <axis xyz="0 0 1"/>
+    <!-- La junta tiene un limite inferior de -180° y uno superior de 180° (se representa en radianes), un torque en Nm y una velocidad en rad/s -->
     <limit lower="-3.14" upper ="3.14" effort="10.0" velocity="10.0"/>
+    <!-- Su sistema de referencia se rota 90° en el eje x para alinear el eje z con eje eje de rotacion deseado (eje z entrando la pantalla si se observa el brazo de frente) -->
+    <!-- No se desplaza en ninguno eje ya que se desea que le rotacion sea en el origen global, que es el origen de la base (despalzar el origen visual del eslabon no desplaza el de la junta) -->
     <origin rpy="1.57 0 0" xyz="0 0 0"/> <!--roll, pitch, yaw-->
   </joint>
+
+  <!-- Abre el bloque de la segunda junta con un nombre y tipo (revolucion) -->
   <joint name="arm_joint" type="revolute"> <!--tipo de junta: revolute, prismatic, fixed-->
+    <!-- El eslabon padre es el hombro -->
     <parent link="shoulder_link"/>
+    <!-- El eslabon hijo es el brazo -->
     <child link="arm_link"/>
+    <!-- La junta rotara en el eje z -->
     <axis xyz="0 0 1"/>
+    <!-- La junta tiene un limite inferior de -180° y uno superior de 180° (se representa en radianes), un torque en Nm y una velocidad en rad/s -->
     <limit lower="-3.14" upper ="3.14" effort="10.0" velocity="10.0"/>
+    <!-- Su sistema de referencia no se rota en ninguno eje ya que la alineacion del eje z se hizo en la junta anterior, y la rotacion de los sistemas de referencia locales se herendan de padre a hijo -->
+    <!-- Se desplaza el origen  30 cm en el lado positivo de x para que la junta coincida con la interseccion de ambos eslabones (la junta se origina en el origen del eslabon padre) -->
+    <!-- Nota: Si bien mover el origen de la parte visual no mueve el de la junta ni el del eslabon, si se debe de considerar para que visualmente coincidan -->
+    <!-- Al recorrer 15 cm la parte visual para que el origen del eslabon coincida con una cara de la caja, la junta se debe recorrer 30 cm para que coincida con la cara del otro extremo   -->
     <origin xyz="0.3 0 0" rpy="0 0 0"/>
   </joint>
+  
+  <!-- Abre el bloque de la tercera junta con un nombre y tipo (revolucion) -->
   <joint name="forearm_joint" type="revolute"> <!--tipo de junta: revolute, prismatic, fixed-->
+    <!-- El eslabon padre es el brazo -->
     <parent link="arm_link"/>
+    <!-- El eslabon hijo es el antebrazo -->
     <child link="forearm_link"/>
+    <!-- La junta rotara en el eje z -->
     <axis xyz="0 0 1"/>
+    <!-- La junta tiene un limite inferior de -180° y uno superior de 180° (se representa en radianes), un torque en Nm y una velocidad en rad/s -->
     <limit lower="-3.14" upper ="3.14" effort="10.0" velocity="10.0"/>
+    <!-- Su sistema de referencia no se rota en ninguno eje ya que la alineacion del eje z se hizo en la primer junta, y la rotacion de los sistemas de referencia locales se herendan de padre a hijo -->
+    <!-- Se desplaza el origen  30 cm en el lado positivo de x para que la junta coincida con la interseccion de ambos eslabones -->
     <origin xyz="0.3 0 0"/>
   </joint>
 </robot>

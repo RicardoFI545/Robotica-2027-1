@@ -1,24 +1,49 @@
+<!-- Los 3 archivos URDF son equivalente cinematicamente hablando, por lo que se opto por no repetir ciertos detalles -->
+<!-- Detalles mas especificos de los valores de las rotaciones y desplazamiento se encuentran documentados en el documento robot_rrr.urdf-->
+<!-- La documentacion de este documentos se enfoca en las funciones nuevas como lo es el uso de meshes -->
+
+<!-- Se le asigna un nombre al modelo URDF y se habilita el espacio de nombres para interpretar macros y variables si se compila con Xacro -->
 <robot name="robot" xmlns:xacro="http://www.ros.org/wiki/xacro">
+<robot name="robot" xmlns:xacro="http://www.ros.org/wiki/xacro">
+  
   <!--Propiedades-->
+  <!-- Xacro permite definir variables con un valor predeterminado para utilizarlas repetidamente  -->
+
+  <!-- Se define una longitud de 30 cm -->
   <xacro:property name="length" value="0.3"/>
+  <!-- Se define una altura de 5 cm -->
   <xacro:property name="width" value="0.05"/>
+  <!-- Se define el nombre del paquete donde estan los meshes -->
   <xacro:property name="pkg" value="robot_description"/>
+  
   <!--Materiales-->
+  <!-- Se definen materiales segun sus valores rgba para poder referenciarlos posteriomente utilizando el nombre -->
+
+  <!-- Se define un material con un nombre que tiene los siguientes valores rgba que corresponden a un negro opaco -->
   <material name="black">
     <color rgba="0 0 0 1"/>
   </material>
+  <!-- Se define un material con un nombre que tiene los siguientes valores rgba que corresponden a un cyan opaco -->
   <material name="cyan">
     <color rgba="0 1 1 1"/>
   </material>
+  <!-- Se define un material con un nombre que tiene los siguientes valores rgba que corresponden a un magenta opaco -->
   <material name="magenta">
     <color rgba="1 0 1 1"/>
   </material>
+  <!-- Se define un material con un nombre que tiene los siguientes valores rgba que corresponden a un amarillo opaco -->
   <material name="yellow">
     <color rgba="1 1 0 1"/>
   </material>
   
   <!--Macros-->
+  <!-- Las macros funcionan como una plantilla generalizada que recibe ciertos parametros, con el fin de evitar repetir lineas de texto  -->
+
   <!--Eslabones-->
+
+  <!-- La macro para definir a los eslabones es la siguiente, se utiliza ${'nombre'} para designar la posicion de los parametros  -->
+  <!-- Se abre el bloque de la macro asigandole un nombre, la cual recibe como parametros el nombre del eslabon, las dimensiones de la caja, el desplazamiento y rotacion de la parter visual y su material -->
+  <!-- Si no se le otorga un parametro, la macro utiliza el valor establecido por defecto, como el xyz="0 0 0" -->
   <xacro:macro name="link_macro" params="name box:='0 0 0' xyz:='0 0 0' rpy:='0 0 0' material:='black'">
     <link name="${name}">
     <visual>
@@ -30,6 +55,8 @@
     </visual>
   </link>
   </xacro:macro>
+
+<!-- Se crea otra macro similar a la anterior, pero el lugar de utilizar una caja como aspecto visual, se utiliza mesh, para la cual se tiene que proporcionar el nombre del archivo y la macro contiene su ubicacion (paquete y carpeta) -->
   <xacro:macro name="link_mesh_macro" params="name box:='0 0 0' xyz:='0 0 0' rpy:='0 0 0' material:='black' mesh">
     <link name="${name}">
     <visual>
@@ -43,6 +70,8 @@
   </xacro:macro>
   
   <!--Juntas-->
+
+  <!-- Se abre el bloque de la macro para las juntas asignandole un nombre, la cual recibe como parametros el nombre de la junta, el tipo, el eslabon padre e hijo, la posicion e su origen y la rotacion de sus sistema de referencia -->
   <xacro:macro name="joint_macro" params="name type parent child rpy xyz">
   <joint name="${name}" type="${type}"> 
     <parent link="${parent}"/>
@@ -54,11 +83,21 @@
   </xacro:macro>
   
   <!--Eslabones-->
+
+  <!-- Se utiliza la macro para definir los 4 eslabones, otorgando los parametros del nombre, las dimensiones de la caja (en sistema internacional), el desplazamiento de la parter visual, su material yla mesh que se utilizara -->
+  <!-- Al no proporcionar el valor de rpy se utiliza el valor por defecto de 0 0 0 -->
+  <!-- Los valores de xyz se definieron con la intencion de que el origen del eslabon este en una de las caras del eslabon para que el aspecto visual se alinie con las juntas rotacionales -->
   <xacro:link_macro      name="base_link"      box="0.5 0.5 0.1"   xyz="0 0 -0.05" material="black"/>
   <xacro:link_mesh_macro name="shoulder_link"  box="0.3 0.05 0.05" xyz="0.15 0 0"  material="cyan"    mesh="link.stl"/>
   <xacro:link_mesh_macro name="arm_link"       box="0.3 0.05 0.05" xyz="0.15 0 0"  material="magenta" mesh="link.stl"/>
   <xacro:link_mesh_macro name="forearm_link"   box="0.3 0.05 0.05" xyz="0.15 0 0"  material="yellow"  mesh="link.stl"/>
+  
+  
   <!--Juntas-->
+
+  <!-- Se utiliza la macro para definir las 3 juntas, otorgando los parametros del nombre, el tipo, el eslabon padre, el eslabon hijo y la posicion y rotacion del sistema de referencia de la junta -->
+  <!-- Los valores de xyz se definieron con la intencion de que la junta se ubique en la interseccion del eslabon padre e hijo (en una de las caras de la caja) -->
+  <!-- El valor de rpy se definio para alinear el eje z con el eje de rotacion deseado de la junta, se hace una sola vez ya que las rotaciones se heredan entre padres e hijos -->
   <xacro:joint_macro name="shoulder_joint"  type="revolute" parent="base_link"      child="shoulder_link" rpy="1.57 0 0"  xyz="0 0 0"/>
   <xacro:joint_macro name="arm_joint"       type="revolute" parent="shoulder_link"  child="arm_link"      rpy="0 0 0"     xyz="0.3 0 0"/>
   <xacro:joint_macro name="forearm_joint"   type="revolute" parent="arm_link"       child="forearm_link"  rpy="0 0 0"     xyz="0.3 0 0"/>

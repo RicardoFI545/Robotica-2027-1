@@ -1,0 +1,278 @@
+[0.523s] DEBUG:colcon:Command line arguments: ['/usr/lib/python3/dist-packages/colcon/__main__.py', 'build', '--symlink-install']
+[0.523s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=True, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=12, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x71262003d910>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x712620195d60>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x712620195d60>>, mixin_verb=('build',))
+[0.669s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.670s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.670s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.670s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.670s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.670s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.670s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/lyfren-arkwraith/Dev/Robotica-2027-1/Proyecto/robot_ws'
+[0.670s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.670s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.670s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.670s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.671s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.671s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.671s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.671s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.671s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.716s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.716s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.716s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.716s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.716s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.716s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.716s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.716s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.717s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.717s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.717s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.717s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.717s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.717s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.717s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.717s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.717s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.717s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.717s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.717s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.717s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.717s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.717s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.717s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.717s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.717s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.717s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.717s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.717s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_bringup) by extensions ['ignore', 'ignore_ament_install']
+[0.718s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_bringup) by extension 'ignore'
+[0.718s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_bringup) by extension 'ignore_ament_install'
+[0.718s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_bringup) by extensions ['colcon_pkg']
+[0.718s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_bringup) by extension 'colcon_pkg'
+[0.718s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_bringup) by extensions ['colcon_meta']
+[0.718s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_bringup) by extension 'colcon_meta'
+[0.718s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_bringup) by extensions ['ros']
+[0.718s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_bringup) by extension 'ros'
+[0.726s] DEBUG:colcon.colcon_core.package_identification:Package 'src/robot_bringup' with type 'ros.ament_python' and name 'robot_bringup'
+[0.727s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_description) by extensions ['ignore', 'ignore_ament_install']
+[0.727s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_description) by extension 'ignore'
+[0.727s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_description) by extension 'ignore_ament_install'
+[0.727s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_description) by extensions ['colcon_pkg']
+[0.727s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_description) by extension 'colcon_pkg'
+[0.727s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_description) by extensions ['colcon_meta']
+[0.727s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_description) by extension 'colcon_meta'
+[0.727s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_description) by extensions ['ros']
+[0.727s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_description) by extension 'ros'
+[0.727s] DEBUG:colcon.colcon_core.package_identification:Package 'src/robot_description' with type 'ros.ament_python' and name 'robot_description'
+[0.727s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_hardware) by extensions ['ignore', 'ignore_ament_install']
+[0.727s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_hardware) by extension 'ignore'
+[0.728s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_hardware) by extension 'ignore_ament_install'
+[0.728s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_hardware) by extensions ['colcon_pkg']
+[0.728s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_hardware) by extension 'colcon_pkg'
+[0.728s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_hardware) by extensions ['colcon_meta']
+[0.728s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_hardware) by extension 'colcon_meta'
+[0.728s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_hardware) by extensions ['ros']
+[0.728s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_hardware) by extension 'ros'
+[0.729s] DEBUG:colcon.colcon_core.package_identification:Package 'src/robot_hardware' with type 'ros.ament_python' and name 'robot_hardware'
+[0.729s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_kinematics) by extensions ['ignore', 'ignore_ament_install']
+[0.729s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_kinematics) by extension 'ignore'
+[0.729s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_kinematics) by extension 'ignore_ament_install'
+[0.729s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_kinematics) by extensions ['colcon_pkg']
+[0.729s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_kinematics) by extension 'colcon_pkg'
+[0.729s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_kinematics) by extensions ['colcon_meta']
+[0.729s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_kinematics) by extension 'colcon_meta'
+[0.729s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_kinematics) by extensions ['ros']
+[0.729s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_kinematics) by extension 'ros'
+[0.730s] DEBUG:colcon.colcon_core.package_identification:Package 'src/robot_kinematics' with type 'ros.ament_python' and name 'robot_kinematics'
+[0.731s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.731s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.731s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.731s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.731s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.789s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.789s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.798s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 292 installed packages in /opt/ros/jazzy
+[0.798s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[1.021s] Level 5:colcon.colcon_core.verb:set package 'robot_bringup' build argument 'cmake_args' from command line to 'None'
+[1.021s] Level 5:colcon.colcon_core.verb:set package 'robot_bringup' build argument 'cmake_target' from command line to 'None'
+[1.021s] Level 5:colcon.colcon_core.verb:set package 'robot_bringup' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[1.021s] Level 5:colcon.colcon_core.verb:set package 'robot_bringup' build argument 'cmake_clean_cache' from command line to 'False'
+[1.021s] Level 5:colcon.colcon_core.verb:set package 'robot_bringup' build argument 'cmake_clean_first' from command line to 'False'
+[1.021s] Level 5:colcon.colcon_core.verb:set package 'robot_bringup' build argument 'cmake_force_configure' from command line to 'False'
+[1.021s] Level 5:colcon.colcon_core.verb:set package 'robot_bringup' build argument 'ament_cmake_args' from command line to 'None'
+[1.021s] Level 5:colcon.colcon_core.verb:set package 'robot_bringup' build argument 'catkin_cmake_args' from command line to 'None'
+[1.021s] Level 5:colcon.colcon_core.verb:set package 'robot_bringup' build argument 'catkin_skip_building_tests' from command line to 'False'
+[1.021s] DEBUG:colcon.colcon_core.verb:Building package 'robot_bringup' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/lyfren-arkwraith/Dev/Robotica-2027-1/Proyecto/robot_ws/build/robot_bringup', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/lyfren-arkwraith/Dev/Robotica-2027-1/Proyecto/robot_ws/install/robot_bringup', 'merge_install': False, 'path': '/home/lyfren-arkwraith/Dev/Robotica-2027-1/Proyecto/robot_ws/src/robot_bringup', 'symlink_install': True, 'test_result_base': None}
+[1.021s] Level 5:colcon.colcon_core.verb:set package 'robot_description' build argument 'cmake_args' from command line to 'None'
+[1.021s] Level 5:colcon.colcon_core.verb:set package 'robot_description' build argument 'cmake_target' from command line to 'None'
+[1.021s] Level 5:colcon.colcon_core.verb:set package 'robot_description' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[1.021s] Level 5:colcon.colcon_core.verb:set package 'robot_description' build argument 'cmake_clean_cache' from command line to 'False'
+[1.021s] Level 5:colcon.colcon_core.verb:set package 'robot_description' build argument 'cmake_clean_first' from command line to 'False'
+[1.021s] Level 5:colcon.colcon_core.verb:set package 'robot_description' build argument 'cmake_force_configure' from command line to 'False'
+[1.021s] Level 5:colcon.colcon_core.verb:set package 'robot_description' build argument 'ament_cmake_args' from command line to 'None'
+[1.021s] Level 5:colcon.colcon_core.verb:set package 'robot_description' build argument 'catkin_cmake_args' from command line to 'None'
+[1.021s] Level 5:colcon.colcon_core.verb:set package 'robot_description' build argument 'catkin_skip_building_tests' from command line to 'False'
+[1.021s] DEBUG:colcon.colcon_core.verb:Building package 'robot_description' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/lyfren-arkwraith/Dev/Robotica-2027-1/Proyecto/robot_ws/build/robot_description', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/lyfren-arkwraith/Dev/Robotica-2027-1/Proyecto/robot_ws/install/robot_description', 'merge_install': False, 'path': '/home/lyfren-arkwraith/Dev/Robotica-2027-1/Proyecto/robot_ws/src/robot_description', 'symlink_install': True, 'test_result_base': None}
+[1.022s] Level 5:colcon.colcon_core.verb:set package 'robot_hardware' build argument 'cmake_args' from command line to 'None'
+[1.022s] Level 5:colcon.colcon_core.verb:set package 'robot_hardware' build argument 'cmake_target' from command line to 'None'
+[1.022s] Level 5:colcon.colcon_core.verb:set package 'robot_hardware' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[1.022s] Level 5:colcon.colcon_core.verb:set package 'robot_hardware' build argument 'cmake_clean_cache' from command line to 'False'
+[1.022s] Level 5:colcon.colcon_core.verb:set package 'robot_hardware' build argument 'cmake_clean_first' from command line to 'False'
+[1.022s] Level 5:colcon.colcon_core.verb:set package 'robot_hardware' build argument 'cmake_force_configure' from command line to 'False'
+[1.022s] Level 5:colcon.colcon_core.verb:set package 'robot_hardware' build argument 'ament_cmake_args' from command line to 'None'
+[1.022s] Level 5:colcon.colcon_core.verb:set package 'robot_hardware' build argument 'catkin_cmake_args' from command line to 'None'
+[1.022s] Level 5:colcon.colcon_core.verb:set package 'robot_hardware' build argument 'catkin_skip_building_tests' from command line to 'False'
+[1.022s] DEBUG:colcon.colcon_core.verb:Building package 'robot_hardware' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/lyfren-arkwraith/Dev/Robotica-2027-1/Proyecto/robot_ws/build/robot_hardware', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/lyfren-arkwraith/Dev/Robotica-2027-1/Proyecto/robot_ws/install/robot_hardware', 'merge_install': False, 'path': '/home/lyfren-arkwraith/Dev/Robotica-2027-1/Proyecto/robot_ws/src/robot_hardware', 'symlink_install': True, 'test_result_base': None}
+[1.022s] Level 5:colcon.colcon_core.verb:set package 'robot_kinematics' build argument 'cmake_args' from command line to 'None'
+[1.022s] Level 5:colcon.colcon_core.verb:set package 'robot_kinematics' build argument 'cmake_target' from command line to 'None'
+[1.022s] Level 5:colcon.colcon_core.verb:set package 'robot_kinematics' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[1.022s] Level 5:colcon.colcon_core.verb:set package 'robot_kinematics' build argument 'cmake_clean_cache' from command line to 'False'
+[1.022s] Level 5:colcon.colcon_core.verb:set package 'robot_kinematics' build argument 'cmake_clean_first' from command line to 'False'
+[1.022s] Level 5:colcon.colcon_core.verb:set package 'robot_kinematics' build argument 'cmake_force_configure' from command line to 'False'
+[1.022s] Level 5:colcon.colcon_core.verb:set package 'robot_kinematics' build argument 'ament_cmake_args' from command line to 'None'
+[1.022s] Level 5:colcon.colcon_core.verb:set package 'robot_kinematics' build argument 'catkin_cmake_args' from command line to 'None'
+[1.022s] Level 5:colcon.colcon_core.verb:set package 'robot_kinematics' build argument 'catkin_skip_building_tests' from command line to 'False'
+[1.022s] DEBUG:colcon.colcon_core.verb:Building package 'robot_kinematics' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/lyfren-arkwraith/Dev/Robotica-2027-1/Proyecto/robot_ws/build/robot_kinematics', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/lyfren-arkwraith/Dev/Robotica-2027-1/Proyecto/robot_ws/install/robot_kinematics', 'merge_install': False, 'path': '/home/lyfren-arkwraith/Dev/Robotica-2027-1/Proyecto/robot_ws/src/robot_kinematics', 'symlink_install': True, 'test_result_base': None}
+[1.022s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[1.023s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[1.023s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/lyfren-arkwraith/Dev/Robotica-2027-1/Proyecto/robot_ws/src/robot_bringup' with build type 'ament_python'
+[1.023s] Level 1:colcon.colcon_core.shell:create_environment_hook('robot_bringup', 'ament_prefix_path')
+[1.032s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[1.032s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lyfren-arkwraith/Dev/Robotica-2027-1/Proyecto/robot_ws/install/robot_bringup/share/robot_bringup/hook/ament_prefix_path.ps1'
+[1.033s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/lyfren-arkwraith/Dev/Robotica-2027-1/Proyecto/robot_ws/install/robot_bringup/share/robot_bringup/hook/ament_prefix_path.dsv'
+[1.037s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lyfren-arkwraith/Dev/Robotica-2027-1/Proyecto/robot_ws/install/robot_bringup/share/robot_bringup/hook/ament_prefix_path.sh'
+[1.041s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.041s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.045s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/lyfren-arkwraith/Dev/Robotica-2027-1/Proyecto/robot_ws/src/robot_description' with build type 'ament_python'
+[1.045s] Level 1:colcon.colcon_core.shell:create_environment_hook('robot_description', 'ament_prefix_path')
+[1.045s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lyfren-arkwraith/Dev/Robotica-2027-1/Proyecto/robot_ws/install/robot_description/share/robot_description/hook/ament_prefix_path.ps1'
+[1.046s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/lyfren-arkwraith/Dev/Robotica-2027-1/Proyecto/robot_ws/install/robot_description/share/robot_description/hook/ament_prefix_path.dsv'
+[1.047s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lyfren-arkwraith/Dev/Robotica-2027-1/Proyecto/robot_ws/install/robot_description/share/robot_description/hook/ament_prefix_path.sh'
+[1.048s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.048s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.050s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/lyfren-arkwraith/Dev/Robotica-2027-1/Proyecto/robot_ws/src/robot_hardware' with build type 'ament_python'
+[1.051s] Level 1:colcon.colcon_core.shell:create_environment_hook('robot_hardware', 'ament_prefix_path')
+[1.051s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lyfren-arkwraith/Dev/Robotica-2027-1/Proyecto/robot_ws/install/robot_hardware/share/robot_hardware/hook/ament_prefix_path.ps1'
+[1.052s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/lyfren-arkwraith/Dev/Robotica-2027-1/Proyecto/robot_ws/install/robot_hardware/share/robot_hardware/hook/ament_prefix_path.dsv'
+[1.054s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lyfren-arkwraith/Dev/Robotica-2027-1/Proyecto/robot_ws/install/robot_hardware/share/robot_hardware/hook/ament_prefix_path.sh'
+[1.056s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.056s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.058s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/lyfren-arkwraith/Dev/Robotica-2027-1/Proyecto/robot_ws/src/robot_kinematics' with build type 'ament_python'
+[1.058s] Level 1:colcon.colcon_core.shell:create_environment_hook('robot_kinematics', 'ament_prefix_path')
+[1.059s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lyfren-arkwraith/Dev/Robotica-2027-1/Proyecto/robot_ws/install/robot_kinematics/share/robot_kinematics/hook/ament_prefix_path.ps1'
+[1.059s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/lyfren-arkwraith/Dev/Robotica-2027-1/Proyecto/robot_ws/install/robot_kinematics/share/robot_kinematics/hook/ament_prefix_path.dsv'
+[1.060s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lyfren-arkwraith/Dev/Robotica-2027-1/Proyecto/robot_ws/install/robot_kinematics/share/robot_kinematics/hook/ament_prefix_path.sh'
+[1.062s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.062s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.272s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/lyfren-arkwraith/Dev/Robotica-2027-1/Proyecto/robot_ws/src/robot_bringup'
+[1.272s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.272s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.474s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/lyfren-arkwraith/Dev/Robotica-2027-1/Proyecto/robot_ws/src/robot_description'
+[1.475s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.475s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.678s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/lyfren-arkwraith/Dev/Robotica-2027-1/Proyecto/robot_ws/src/robot_hardware'
+[1.679s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.679s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.884s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/lyfren-arkwraith/Dev/Robotica-2027-1/Proyecto/robot_ws/src/robot_kinematics'
+[1.885s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.885s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[3.290s] DEBUG:colcon.colcon_core.task.python.build:Available setuptools commands: alias, bdist, init_catalog, build, install_headers, update_catalog, egg_info, install, bdist_dumb, sdist, develop, symlink_data, register, install_egg_info, compile_catalog, check, build_ext, install_scripts, test, setopt, install_data, build_py, dist_info, rotate, saveopts, upload, easy_install, build_scripts, extract_messages, editable_wheel, clean, build_clib, bdist_rpm, bdist_egg, install_lib, upload_docs
+[3.291s] DEBUG:colcon.colcon_core.task.python.build:Available setuptools commands: alias, bdist, init_catalog, build, install_headers, update_catalog, egg_info, install, bdist_dumb, sdist, develop, symlink_data, register, install_egg_info, compile_catalog, check, build_ext, install_scripts, test, setopt, install_data, build_py, dist_info, rotate, saveopts, upload, easy_install, build_scripts, extract_messages, editable_wheel, clean, build_clib, bdist_rpm, bdist_egg, install_lib, upload_docs
+[3.292s] DEBUG:colcon.colcon_core.task.python.build:Available setuptools commands: alias, bdist, init_catalog, build, install_headers, update_catalog, egg_info, install, bdist_dumb, sdist, develop, symlink_data, register, install_egg_info, compile_catalog, check, build_ext, install_scripts, test, setopt, install_data, build_py, dist_info, rotate, saveopts, upload, easy_install, build_scripts, extract_messages, editable_wheel, clean, build_clib, bdist_rpm, bdist_egg, install_lib, upload_docs
+[3.292s] DEBUG:colcon.colcon_core.task.python.build:Available setuptools commands: alias, bdist, init_catalog, build, install_headers, update_catalog, egg_info, install, bdist_dumb, sdist, develop, symlink_data, register, install_egg_info, compile_catalog, check, build_ext, install_scripts, test, setopt, install_data, build_py, dist_info, rotate, saveopts, upload, easy_install, build_scripts, extract_messages, editable_wheel, clean, build_clib, bdist_rpm, bdist_egg, install_lib, upload_docs
+[3.628s] DEBUG:colcon.colcon_core.task.python.build:Available setuptools 'develop' options: --version, --upgrade, --allow-hosts, --quiet, --uninstall, --record, --index-url, --always-unzip, --help, --exclude-scripts, --user, --optimize, --site-dirs, --force-installation-into-system-dir, --zip-ok, --no-user-cfg, --find-links, --install-dir, --editable, --dry-run, --no-find-links, --prefix, --always-copy, --script-dir, --verbose, --build-directory, --install-layout, --egg-path, --no-deps, --local-snapshots-ok, --multi-version
+[3.631s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/lyfren-arkwraith/Dev/Robotica-2027-1/Proyecto/robot_ws/build/robot_bringup': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PS1=(EntornoROS) \[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ PYTHONPATH=/home/lyfren-arkwraith/Dev/Robotica-2027-1/Proyecto/robot_ws/build/robot_bringup/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lyfren-arkwraith/Dev/Robotica-2027-1/Proyecto/robot_ws/install/robot_bringup/lib/python3.12/site-packages:${PYTHONPATH} VIRTUAL_ENV_PROMPT=(EntornoROS) /home/lyfren-arkwraith/Dev/Scripts/EntornoROS/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/lyfren-arkwraith/Dev/Robotica-2027-1/Proyecto/robot_ws/build/robot_bringup/build --no-deps symlink_data
+[3.639s] DEBUG:colcon.colcon_core.task.python.build:Available setuptools 'develop' options: --version, --upgrade, --allow-hosts, --quiet, --uninstall, --record, --index-url, --always-unzip, --help, --exclude-scripts, --user, --optimize, --site-dirs, --force-installation-into-system-dir, --zip-ok, --no-user-cfg, --find-links, --install-dir, --editable, --dry-run, --no-find-links, --prefix, --always-copy, --script-dir, --verbose, --build-directory, --install-layout, --egg-path, --no-deps, --local-snapshots-ok, --multi-version
+[3.641s] DEBUG:colcon.colcon_core.task.python.build:Available setuptools 'develop' options: --version, --upgrade, --allow-hosts, --quiet, --uninstall, --record, --index-url, --always-unzip, --help, --exclude-scripts, --user, --optimize, --site-dirs, --force-installation-into-system-dir, --zip-ok, --no-user-cfg, --find-links, --install-dir, --editable, --dry-run, --no-find-links, --prefix, --always-copy, --script-dir, --verbose, --build-directory, --install-layout, --egg-path, --no-deps, --local-snapshots-ok, --multi-version
+[3.641s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/lyfren-arkwraith/Dev/Robotica-2027-1/Proyecto/robot_ws/build/robot_kinematics': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PS1=(EntornoROS) \[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ PYTHONPATH=/home/lyfren-arkwraith/Dev/Robotica-2027-1/Proyecto/robot_ws/build/robot_kinematics/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lyfren-arkwraith/Dev/Robotica-2027-1/Proyecto/robot_ws/install/robot_kinematics/lib/python3.12/site-packages:${PYTHONPATH} VIRTUAL_ENV_PROMPT=(EntornoROS) /home/lyfren-arkwraith/Dev/Scripts/EntornoROS/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/lyfren-arkwraith/Dev/Robotica-2027-1/Proyecto/robot_ws/build/robot_kinematics/build --no-deps symlink_data
+[3.643s] DEBUG:colcon.colcon_core.task.python.build:Available setuptools 'develop' options: --version, --upgrade, --allow-hosts, --quiet, --uninstall, --record, --index-url, --always-unzip, --help, --exclude-scripts, --user, --optimize, --site-dirs, --force-installation-into-system-dir, --zip-ok, --no-user-cfg, --find-links, --install-dir, --editable, --dry-run, --no-find-links, --prefix, --always-copy, --script-dir, --verbose, --build-directory, --install-layout, --egg-path, --no-deps, --local-snapshots-ok, --multi-version
+[3.643s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/lyfren-arkwraith/Dev/Robotica-2027-1/Proyecto/robot_ws/build/robot_description': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PS1=(EntornoROS) \[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ PYTHONPATH=/home/lyfren-arkwraith/Dev/Robotica-2027-1/Proyecto/robot_ws/build/robot_description/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lyfren-arkwraith/Dev/Robotica-2027-1/Proyecto/robot_ws/install/robot_description/lib/python3.12/site-packages:${PYTHONPATH} VIRTUAL_ENV_PROMPT=(EntornoROS) /home/lyfren-arkwraith/Dev/Scripts/EntornoROS/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/lyfren-arkwraith/Dev/Robotica-2027-1/Proyecto/robot_ws/build/robot_description/build --no-deps symlink_data
+[3.645s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/lyfren-arkwraith/Dev/Robotica-2027-1/Proyecto/robot_ws/build/robot_hardware': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PS1=(EntornoROS) \[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ PYTHONPATH=/home/lyfren-arkwraith/Dev/Robotica-2027-1/Proyecto/robot_ws/build/robot_hardware/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lyfren-arkwraith/Dev/Robotica-2027-1/Proyecto/robot_ws/install/robot_hardware/lib/python3.12/site-packages:${PYTHONPATH} VIRTUAL_ENV_PROMPT=(EntornoROS) /home/lyfren-arkwraith/Dev/Scripts/EntornoROS/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/lyfren-arkwraith/Dev/Robotica-2027-1/Proyecto/robot_ws/build/robot_hardware/build --no-deps symlink_data
+[4.271s] Level 1:colcon.colcon_core.shell:create_environment_hook('robot_description', 'pythonpath_develop')
+[4.271s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lyfren-arkwraith/Dev/Robotica-2027-1/Proyecto/robot_ws/build/robot_description/share/robot_description/hook/pythonpath_develop.ps1'
+[4.271s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/lyfren-arkwraith/Dev/Robotica-2027-1/Proyecto/robot_ws/build/robot_description' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PS1=(EntornoROS) \[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ PYTHONPATH=/home/lyfren-arkwraith/Dev/Robotica-2027-1/Proyecto/robot_ws/build/robot_description/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lyfren-arkwraith/Dev/Robotica-2027-1/Proyecto/robot_ws/install/robot_description/lib/python3.12/site-packages:${PYTHONPATH} VIRTUAL_ENV_PROMPT=(EntornoROS) /home/lyfren-arkwraith/Dev/Scripts/EntornoROS/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/lyfren-arkwraith/Dev/Robotica-2027-1/Proyecto/robot_ws/build/robot_description/build --no-deps symlink_data
+[4.272s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/lyfren-arkwraith/Dev/Robotica-2027-1/Proyecto/robot_ws/build/robot_description/share/robot_description/hook/pythonpath_develop.dsv'
+[4.272s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lyfren-arkwraith/Dev/Robotica-2027-1/Proyecto/robot_ws/build/robot_description/share/robot_description/hook/pythonpath_develop.sh'
+[4.287s] Level 1:colcon.colcon_core.environment:checking '/home/lyfren-arkwraith/Dev/Robotica-2027-1/Proyecto/robot_ws/install/robot_description' for CMake module files
+[4.288s] Level 1:colcon.colcon_core.environment:checking '/home/lyfren-arkwraith/Dev/Robotica-2027-1/Proyecto/robot_ws/install/robot_description' for CMake config files
+[4.290s] Level 1:colcon.colcon_core.environment:checking '/home/lyfren-arkwraith/Dev/Robotica-2027-1/Proyecto/robot_ws/install/robot_description/lib'
+[4.290s] Level 1:colcon.colcon_core.environment:checking '/home/lyfren-arkwraith/Dev/Robotica-2027-1/Proyecto/robot_ws/install/robot_description/bin'
+[4.290s] Level 1:colcon.colcon_core.environment:checking '/home/lyfren-arkwraith/Dev/Robotica-2027-1/Proyecto/robot_ws/install/robot_description/lib/pkgconfig/robot_description.pc'
+[4.291s] Level 1:colcon.colcon_core.environment:checking '/home/lyfren-arkwraith/Dev/Robotica-2027-1/Proyecto/robot_ws/install/robot_description/lib/python3.12/site-packages'
+[4.291s] Level 1:colcon.colcon_core.shell:create_environment_hook('robot_description', 'pythonpath')
+[4.291s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lyfren-arkwraith/Dev/Robotica-2027-1/Proyecto/robot_ws/install/robot_description/share/robot_description/hook/pythonpath.ps1'
+[4.292s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/lyfren-arkwraith/Dev/Robotica-2027-1/Proyecto/robot_ws/install/robot_description/share/robot_description/hook/pythonpath.dsv'
+[4.296s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lyfren-arkwraith/Dev/Robotica-2027-1/Proyecto/robot_ws/install/robot_description/share/robot_description/hook/pythonpath.sh'
+[4.298s] Level 1:colcon.colcon_core.environment:checking '/home/lyfren-arkwraith/Dev/Robotica-2027-1/Proyecto/robot_ws/install/robot_description/bin'
+[4.298s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(robot_description)
+[4.298s] INFO:colcon.colcon_core.shell:Creating package script '/home/lyfren-arkwraith/Dev/Robotica-2027-1/Proyecto/robot_ws/install/robot_description/share/robot_description/package.ps1'
+[4.304s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/lyfren-arkwraith/Dev/Robotica-2027-1/Proyecto/robot_ws/install/robot_description/share/robot_description/package.dsv'
+[4.311s] INFO:colcon.colcon_core.shell:Creating package script '/home/lyfren-arkwraith/Dev/Robotica-2027-1/Proyecto/robot_ws/install/robot_description/share/robot_description/package.sh'
+[4.313s] INFO:colcon.colcon_core.shell:Creating package script '/home/lyfren-arkwraith/Dev/Robotica-2027-1/Proyecto/robot_ws/install/robot_description/share/robot_description/package.bash'
+[4.320s] INFO:colcon.colcon_core.shell:Creating package script '/home/lyfren-arkwraith/Dev/Robotica-2027-1/Proyecto/robot_ws/install/robot_description/share/robot_description/package.zsh'
+[4.324s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/lyfren-arkwraith/Dev/Robotica-2027-1/Proyecto/robot_ws/install/robot_description/share/colcon-core/packages/robot_description)
+[4.327s] Level 1:colcon.colcon_core.shell:create_environment_hook('robot_hardware', 'pythonpath_develop')
+[4.328s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lyfren-arkwraith/Dev/Robotica-2027-1/Proyecto/robot_ws/build/robot_hardware/share/robot_hardware/hook/pythonpath_develop.ps1'
+[4.329s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/lyfren-arkwraith/Dev/Robotica-2027-1/Proyecto/robot_ws/build/robot_hardware' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PS1=(EntornoROS) \[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ PYTHONPATH=/home/lyfren-arkwraith/Dev/Robotica-2027-1/Proyecto/robot_ws/build/robot_hardware/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lyfren-arkwraith/Dev/Robotica-2027-1/Proyecto/robot_ws/install/robot_hardware/lib/python3.12/site-packages:${PYTHONPATH} VIRTUAL_ENV_PROMPT=(EntornoROS) /home/lyfren-arkwraith/Dev/Scripts/EntornoROS/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/lyfren-arkwraith/Dev/Robotica-2027-1/Proyecto/robot_ws/build/robot_hardware/build --no-deps symlink_data
+[4.330s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/lyfren-arkwraith/Dev/Robotica-2027-1/Proyecto/robot_ws/build/robot_hardware/share/robot_hardware/hook/pythonpath_develop.dsv'
+[4.331s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lyfren-arkwraith/Dev/Robotica-2027-1/Proyecto/robot_ws/build/robot_hardware/share/robot_hardware/hook/pythonpath_develop.sh'
+[4.333s] Level 1:colcon.colcon_core.environment:checking '/home/lyfren-arkwraith/Dev/Robotica-2027-1/Proyecto/robot_ws/install/robot_hardware' for CMake module files
+[4.335s] Level 1:colcon.colcon_core.environment:checking '/home/lyfren-arkwraith/Dev/Robotica-2027-1/Proyecto/robot_ws/install/robot_hardware' for CMake config files
+[4.336s] Level 1:colcon.colcon_core.environment:checking '/home/lyfren-arkwraith/Dev/Robotica-2027-1/Proyecto/robot_ws/install/robot_hardware/lib'
+[4.336s] Level 1:colcon.colcon_core.environment:checking '/home/lyfren-arkwraith/Dev/Robotica-2027-1/Proyecto/robot_ws/install/robot_hardware/bin'
+[4.336s] Level 1:colcon.colcon_core.environment:checking '/home/lyfren-arkwraith/Dev/Robotica-2027-1/Proyecto/robot_ws/install/robot_hardware/lib/pkgconfig/robot_hardware.pc'
+[4.337s] Level 1:colcon.colcon_core.environment:checking '/home/lyfren-arkwraith/Dev/Robotica-2027-1/Proyecto/robot_ws/install/robot_hardware/lib/python3.12/site-packages'
+[4.337s] Level 1:colcon.colcon_core.shell:create_environment_hook('robot_hardware', 'pythonpath')
+[4.337s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lyfren-arkwraith/Dev/Robotica-2027-1/Proyecto/robot_ws/install/robot_hardware/share/robot_hardware/hook/pythonpath.ps1'
+[4.339s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/lyfren-arkwraith/Dev/Robotica-2027-1/Proyecto/robot_ws/install/robot_hardware/share/robot_hardware/hook/pythonpath.dsv'
+[4.340s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lyfren-arkwraith/Dev/Robotica-2027-1/Proyecto/robot_ws/install/robot_hardware/share/robot_hardware/hook/pythonpath.sh'
+[4.342s] Level 1:colcon.colcon_core.environment:checking '/home/lyfren-arkwraith/Dev/Robotica-2027-1/Proyecto/robot_ws/install/robot_hardware/bin'
+[4.342s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(robot_hardware)
+[4.343s] INFO:colcon.colcon_core.shell:Creating package script '/home/lyfren-arkwraith/Dev/Robotica-2027-1/Proyecto/robot_ws/install/robot_hardware/share/robot_hardware/package.ps1'
+[4.344s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/lyfren-arkwraith/Dev/Robotica-2027-1/Proyecto/robot_ws/install/robot_hardware/share/robot_hardware/package.dsv'
+[4.345s] INFO:colcon.colcon_core.shell:Creating package script '/home/lyfren-arkwraith/Dev/Robotica-2027-1/Proyecto/robot_ws/install/robot_hardware/share/robot_hardware/package.sh'
+[4.346s] INFO:colcon.colcon_core.shell:Creating package script '/home/lyfren-arkwraith/Dev/Robotica-2027-1/Proyecto/robot_ws/install/robot_hardware/share/robot_hardware/package.bash'
+[4.347s] INFO:colcon.colcon_core.shell:Creating package script '/home/lyfren-arkwraith/Dev/Robotica-2027-1/Proyecto/robot_ws/install/robot_hardware/share/robot_hardware/package.zsh'
+[4.348s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/lyfren-arkwraith/Dev/Robotica-2027-1/Proyecto/robot_ws/install/robot_hardware/share/colcon-core/packages/robot_hardware)
+[4.350s] Level 1:colcon.colcon_core.shell:create_environment_hook('robot_kinematics', 'pythonpath_develop')
+[4.351s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lyfren-arkwraith/Dev/Robotica-2027-1/Proyecto/robot_ws/build/robot_kinematics/share/robot_kinematics/hook/pythonpath_develop.ps1'
+[4.352s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/lyfren-arkwraith/Dev/Robotica-2027-1/Proyecto/robot_ws/build/robot_bringup' returned '1': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PS1=(EntornoROS) \[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ PYTHONPATH=/home/lyfren-arkwraith/Dev/Robotica-2027-1/Proyecto/robot_ws/build/robot_bringup/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lyfren-arkwraith/Dev/Robotica-2027-1/Proyecto/robot_ws/install/robot_bringup/lib/python3.12/site-packages:${PYTHONPATH} VIRTUAL_ENV_PROMPT=(EntornoROS) /home/lyfren-arkwraith/Dev/Scripts/EntornoROS/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/lyfren-arkwraith/Dev/Robotica-2027-1/Proyecto/robot_ws/build/robot_bringup/build --no-deps symlink_data
+[4.353s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/lyfren-arkwraith/Dev/Robotica-2027-1/Proyecto/robot_ws/build/robot_kinematics/share/robot_kinematics/hook/pythonpath_develop.dsv'
+[4.355s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/lyfren-arkwraith/Dev/Robotica-2027-1/Proyecto/robot_ws/build/robot_kinematics' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PS1=(EntornoROS) \[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ PYTHONPATH=/home/lyfren-arkwraith/Dev/Robotica-2027-1/Proyecto/robot_ws/build/robot_kinematics/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lyfren-arkwraith/Dev/Robotica-2027-1/Proyecto/robot_ws/install/robot_kinematics/lib/python3.12/site-packages:${PYTHONPATH} VIRTUAL_ENV_PROMPT=(EntornoROS) /home/lyfren-arkwraith/Dev/Scripts/EntornoROS/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/lyfren-arkwraith/Dev/Robotica-2027-1/Proyecto/robot_ws/build/robot_kinematics/build --no-deps symlink_data
+[4.356s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lyfren-arkwraith/Dev/Robotica-2027-1/Proyecto/robot_ws/build/robot_kinematics/share/robot_kinematics/hook/pythonpath_develop.sh'
+[4.357s] Level 1:colcon.colcon_core.environment:checking '/home/lyfren-arkwraith/Dev/Robotica-2027-1/Proyecto/robot_ws/install/robot_kinematics' for CMake module files
+[4.358s] Level 1:colcon.colcon_core.environment:checking '/home/lyfren-arkwraith/Dev/Robotica-2027-1/Proyecto/robot_ws/install/robot_kinematics' for CMake config files
+[4.359s] Level 1:colcon.colcon_core.environment:checking '/home/lyfren-arkwraith/Dev/Robotica-2027-1/Proyecto/robot_ws/install/robot_kinematics/lib'
+[4.359s] Level 1:colcon.colcon_core.environment:checking '/home/lyfren-arkwraith/Dev/Robotica-2027-1/Proyecto/robot_ws/install/robot_kinematics/bin'
+[4.360s] Level 1:colcon.colcon_core.environment:checking '/home/lyfren-arkwraith/Dev/Robotica-2027-1/Proyecto/robot_ws/install/robot_kinematics/lib/pkgconfig/robot_kinematics.pc'
+[4.360s] Level 1:colcon.colcon_core.environment:checking '/home/lyfren-arkwraith/Dev/Robotica-2027-1/Proyecto/robot_ws/install/robot_kinematics/lib/python3.12/site-packages'
+[4.360s] Level 1:colcon.colcon_core.shell:create_environment_hook('robot_kinematics', 'pythonpath')
+[4.361s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lyfren-arkwraith/Dev/Robotica-2027-1/Proyecto/robot_ws/install/robot_kinematics/share/robot_kinematics/hook/pythonpath.ps1'
+[4.361s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/lyfren-arkwraith/Dev/Robotica-2027-1/Proyecto/robot_ws/install/robot_kinematics/share/robot_kinematics/hook/pythonpath.dsv'
+[4.363s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lyfren-arkwraith/Dev/Robotica-2027-1/Proyecto/robot_ws/install/robot_kinematics/share/robot_kinematics/hook/pythonpath.sh'
+[4.365s] Level 1:colcon.colcon_core.environment:checking '/home/lyfren-arkwraith/Dev/Robotica-2027-1/Proyecto/robot_ws/install/robot_kinematics/bin'
+[4.365s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(robot_kinematics)
+[4.365s] INFO:colcon.colcon_core.shell:Creating package script '/home/lyfren-arkwraith/Dev/Robotica-2027-1/Proyecto/robot_ws/install/robot_kinematics/share/robot_kinematics/package.ps1'
+[4.367s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/lyfren-arkwraith/Dev/Robotica-2027-1/Proyecto/robot_ws/install/robot_kinematics/share/robot_kinematics/package.dsv'
+[4.368s] INFO:colcon.colcon_core.shell:Creating package script '/home/lyfren-arkwraith/Dev/Robotica-2027-1/Proyecto/robot_ws/install/robot_kinematics/share/robot_kinematics/package.sh'
+[4.369s] INFO:colcon.colcon_core.shell:Creating package script '/home/lyfren-arkwraith/Dev/Robotica-2027-1/Proyecto/robot_ws/install/robot_kinematics/share/robot_kinematics/package.bash'
+[4.372s] INFO:colcon.colcon_core.shell:Creating package script '/home/lyfren-arkwraith/Dev/Robotica-2027-1/Proyecto/robot_ws/install/robot_kinematics/share/robot_kinematics/package.zsh'
+[4.372s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/lyfren-arkwraith/Dev/Robotica-2027-1/Proyecto/robot_ws/install/robot_kinematics/share/colcon-core/packages/robot_kinematics)
+[4.383s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[4.383s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[4.383s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '1'
+[4.383s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[4.409s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[4.409s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[4.409s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[4.441s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[4.442s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/lyfren-arkwraith/Dev/Robotica-2027-1/Proyecto/robot_ws/install/local_setup.ps1'
+[4.447s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/lyfren-arkwraith/Dev/Robotica-2027-1/Proyecto/robot_ws/install/_local_setup_util_ps1.py'
+[4.457s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/lyfren-arkwraith/Dev/Robotica-2027-1/Proyecto/robot_ws/install/setup.ps1'
+[4.462s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/lyfren-arkwraith/Dev/Robotica-2027-1/Proyecto/robot_ws/install/local_setup.sh'
+[4.465s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/lyfren-arkwraith/Dev/Robotica-2027-1/Proyecto/robot_ws/install/_local_setup_util_sh.py'
+[4.466s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/lyfren-arkwraith/Dev/Robotica-2027-1/Proyecto/robot_ws/install/setup.sh'
+[4.470s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/lyfren-arkwraith/Dev/Robotica-2027-1/Proyecto/robot_ws/install/local_setup.bash'
+[4.474s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/lyfren-arkwraith/Dev/Robotica-2027-1/Proyecto/robot_ws/install/setup.bash'
+[4.477s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/lyfren-arkwraith/Dev/Robotica-2027-1/Proyecto/robot_ws/install/local_setup.zsh'
+[4.480s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/lyfren-arkwraith/Dev/Robotica-2027-1/Proyecto/robot_ws/install/setup.zsh'

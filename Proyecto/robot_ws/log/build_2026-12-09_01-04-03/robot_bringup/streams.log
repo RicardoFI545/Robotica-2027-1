@@ -1,0 +1,17 @@
+[2.607s] Invoking command in '/home/lyfren-arkwraith/Dev/Robotica-2027-1/Proyecto/robot_ws/build/robot_bringup': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PS1=(EntornoROS) \[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ PYTHONPATH=/home/lyfren-arkwraith/Dev/Robotica-2027-1/Proyecto/robot_ws/build/robot_bringup/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lyfren-arkwraith/Dev/Robotica-2027-1/Proyecto/robot_ws/install/robot_bringup/lib/python3.12/site-packages:${PYTHONPATH} VIRTUAL_ENV_PROMPT=(EntornoROS) /home/lyfren-arkwraith/Dev/Scripts/EntornoROS/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/lyfren-arkwraith/Dev/Robotica-2027-1/Proyecto/robot_ws/build/robot_bringup/build --no-deps symlink_data
+[2.938s] running develop
+[3.126s] running egg_info
+[3.143s] writing robot_bringup.egg-info/PKG-INFO
+[3.144s] writing dependency_links to robot_bringup.egg-info/dependency_links.txt
+[3.145s] writing requirements to robot_bringup.egg-info/requires.txt
+[3.145s] writing top-level names to robot_bringup.egg-info/top_level.txt
+[3.182s] reading manifest file 'robot_bringup.egg-info/SOURCES.txt'
+[3.183s] writing manifest file 'robot_bringup.egg-info/SOURCES.txt'
+[3.202s] running build_ext
+[3.202s] Creating /home/lyfren-arkwraith/Dev/Robotica-2027-1/Proyecto/robot_ws/install/robot_bringup/lib/python3.12/site-packages/robot-bringup.egg-link (link to .)
+[3.202s] 
+[3.203s] Installed /home/lyfren-arkwraith/Dev/Robotica-2027-1/Proyecto/robot_ws/build/robot_bringup
+[3.203s] running symlink_data
+[3.203s] symbolically linking /home/lyfren-arkwraith/Dev/Robotica-2027-1/Proyecto/robot_ws/build/robot_bringup/launch/rviz_bringup.launch.py -> /home/lyfren-arkwraith/Dev/Robotica-2027-1/Proyecto/robot_ws/install/robot_bringup/share/robot_bringup/launch
+[3.203s] error: [Errno 17] File exists: '/home/lyfren-arkwraith/Dev/Robotica-2027-1/Proyecto/robot_ws/build/robot_bringup/launch/rviz_bringup.launch.py' -> '/home/lyfren-arkwraith/Dev/Robotica-2027-1/Proyecto/robot_ws/install/robot_bringup/share/robot_bringup/launch/rviz_bringup.launch.py'
+[3.328s] Invoked command in '/home/lyfren-arkwraith/Dev/Robotica-2027-1/Proyecto/robot_ws/build/robot_bringup' returned '1': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PS1=(EntornoROS) \[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ PYTHONPATH=/home/lyfren-arkwraith/Dev/Robotica-2027-1/Proyecto/robot_ws/build/robot_bringup/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lyfren-arkwraith/Dev/Robotica-2027-1/Proyecto/robot_ws/install/robot_bringup/lib/python3.12/site-packages:${PYTHONPATH} VIRTUAL_ENV_PROMPT=(EntornoROS) /home/lyfren-arkwraith/Dev/Scripts/EntornoROS/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/lyfren-arkwraith/Dev/Robotica-2027-1/Proyecto/robot_ws/build/robot_bringup/build --no-deps symlink_data
