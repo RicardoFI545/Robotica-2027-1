@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 from launch import LaunchDescription                              # Usado para devolver la lista launch description que devolverá el código
-from launch_ros.actions import Node                               # Se importa el objeto Node de las acciones de ROS (para realizar acciones sobre el nodo)
+from launch_ros.actions import Node                               # Se importa el objeto Node para indicar se debe arrancar un ejecutable como nodo
 from ament_index_python import get_package_share_directory        # Buscador inteligente de carpetas (para crear las rutas)
 from launch.substitutions import Command                          # Se utiliza Command para ejecutar una acción antes de encender los nodos (xacro)
 from launch_ros.parameter_descriptions import ParameterValue      # Se utiliza para enviar XML como str de forma específica
@@ -15,18 +15,18 @@ def generate_launch_description(): # Generación del launch description
   
   # Nodos
   rviz_node = Node(                 # Se activa el nodo de rviz
-    package="rviz2",                # Nombre de la carpeta en donde se encuentra el programa
+    package="rviz2",                # Nombre del paquete en donde se encuentra el programa
     executable="rviz2",             # Nombre del programa a correr
     arguments=["-d", rviz_path])    # Argumentos: -d significa es un archivo de configuración de display y rviz path da la ruta de dicha configuración guardada
   
   # Robot description (publica urdf)
   robot_description_node = Node(          # Se activa el nodo estándar de robot_description_node
-    package="robot_state_publisher",      # Nombre de Carpeta en donde se encuentra el programa
+    package="robot_state_publisher",      # Nombre del paquete en donde se encuentra el programa
     executable="robot_state_publisher",   # Nombre del programa a correr
     parameters=[urdf_param])              # Se le envían como parámetros de inicialización al nodo el diccionario que contiene el URDF
   
   # Interfaz gráfica para publicar estado de juntas
-  joint_publisher_node = Node(                      # Se crea el nodo que permite la inetercción con sliders para la interacción gráficas de las juntas
+  joint_publisher_node = Node(                      # Se crea el nodo que permite la inetercción con sliders para la interaccion gráficas de las juntas
     package="joint_state_publisher_gui",            # Al mover una barra, el nodo publica un nuevo ángulo en el estado de las juntas.
     executable="joint_state_publisher_gui")         
   

@@ -71,7 +71,7 @@
   <!-- Se utiliza la macro para definir los 4 eslabones, otorgando los parametros del nombre, las dimensiones de la caja (en sistema internacional), el desplazamiento de la parter visual y su material -->
   <!-- Al no proporcionar el valor de rpy se utiliza el valor por defecto de 0 0 0 -->
   <!-- Los valores de xyz se definieron con la intencion de que el origen del eslabon este en una de las caras del eslabon para que el aspecto visual se alinie con las juntas rotacionales -->
-  xacro:link_macro name="base_link"      box="0.5 0.5 0.1"   xyz="0 0 -0.05" material="black"/>
+  <xacro:link_macro name="base_link"      box="0.5 0.5 0.1"   xyz="0 0 -0.05" material="black"/>
   <xacro:link_macro name="shoulder_link"  box="0.3 0.05 0.05" xyz="0.15 0 0"  material="cyan"/>
   <xacro:link_macro name="arm_link"       box="0.3 0.05 0.05" xyz="0.15 0 0"  material="magenta"/>
   <xacro:link_macro name="forearm_link"   box="0.3 0.05 0.05" xyz="0.15 0 0"  material="yellow"/>
